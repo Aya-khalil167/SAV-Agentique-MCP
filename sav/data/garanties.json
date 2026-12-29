@@ -1,0 +1,7 @@
+{
+  "SN-1001": {"produit": "Distributeur de boissons VendoPro X2", "client": "Cafétéria Atlas", "date_achat": "2025-06-15", "duree_garantie_mois": 24},
+  "SN-1002": {"produit": "Distributeur de boissons VendoPro X2", "client": "Lycée Ibn Sina", "date_achat": "2023-01-10", "duree_garantie_mois": 12},
+  "SN-2001": {"produit": "Machine à café professionnelle BrewMaster 500", "client": "Hôtel Sahara", "date_achat": "2024-03-02", "duree_garantie_mois": 24},
+  "SN-2002": {"produit": "Machine à café professionnelle BrewMaster 500", "client": "Restaurant Al Waha", "date_achat": "2026-09-20", "duree_garantie_mois": 36},
+  "SN-3001": {"produit": "Lave-vaisselle industriel CleanPro 90", "client": "Cantine Universitaire", "date_achat": "2022-11-05", "duree_garantie_mois": 24}
+}
